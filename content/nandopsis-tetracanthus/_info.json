@@ -4,7 +4,7 @@
   "traits": {
     "size": "20-30",
     "lifespan": "10-15",
-    "activityTime": "diurnal",
+    "activityTime": "day",
     "careLevel": 3,
     "behaviour": 4,
     "breedingDifficulty": 3
