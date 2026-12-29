@@ -20,6 +20,8 @@ const expectedStructure = {
   },
 };
 
+const allowedActivityTimes = ["day", "night"];
+
 const checkStructure = (obj, structure) => {
   for (const key in structure) {
     if (typeof structure[key] === "object") {
@@ -62,6 +64,11 @@ describe("check _info.json files structure", () => {
     test(`${dirName} should have valid _info.json file`, () => {
       const data = JSON.parse(fs.readFileSync(file, "utf8"));
       expect(checkStructure(data, expectedStructure)).toBe(true);
+    });
+
+    test(`${dirName} should have an allowed activityTime`, () => {
+      const data = JSON.parse(fs.readFileSync(file, "utf8"));
+      expect(allowedActivityTimes).toContain(data.traits.activityTime);
     });
   });
 });
