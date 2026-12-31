@@ -6,7 +6,7 @@
     "lifespan": "3-5",
     "activityTime": "day",
     "careLevel": 2,
-    "behaviour": 1,
+    "behaviour": 2,
     "breedingDifficulty": 4
   },
   "tankInfo": {
