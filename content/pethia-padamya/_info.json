@@ -2,7 +2,7 @@
   "scientificName": "Pethia padamya",
   "family": "Cyprinidae",
   "traits": {
-    "size": "5-7",
+    "size": "4-5",
     "lifespan": "5-7",
     "activityTime": "day",
     "careLevel": 2,
@@ -10,9 +10,9 @@
     "breedingDifficulty": 3
   },
   "tankInfo": {
-    "temperature": "22-26",
+    "temperature": "18-25",
     "volume": 80,
-    "gh": "5-10",
-    "ph": "6.0-7.5"
+    "gh": "5-15",
+    "ph": "6.5-8.0"
   }
 }

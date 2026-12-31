@@ -2,7 +2,7 @@
   "scientificName": "Pethia erythromycter",
   "family": "Cyprinidae",
   "traits": {
-    "size": "4-5",
+    "size": "3-4",
     "lifespan": "3-5",
     "activityTime": "day",
     "careLevel": 2,
@@ -10,9 +10,9 @@
     "breedingDifficulty": 3
   },
   "tankInfo": {
-    "temperature": "22-26",
+    "temperature": "18-24",
     "volume": 60,
     "gh": "5-12",
-    "ph": "6.0-7.5"
+    "ph": "6.8-7.5"
   }
 }

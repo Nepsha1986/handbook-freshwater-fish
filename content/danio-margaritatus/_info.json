@@ -11,7 +11,7 @@
   },
   "tankInfo": {
     "temperature": "20-26",
-    "volume": 50,
+    "volume": 40,
     "gh": "5-12",
     "ph": "6.5-7.5"
   }

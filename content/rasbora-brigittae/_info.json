@@ -2,8 +2,8 @@
   "scientificName": "Rasbora brigittae",
   "family": "Cyprinidae",
   "traits": {
-    "size": "2-3",
-    "lifespan": "5-8",
+    "size": "1.5-2",
+    "lifespan": "2-4",
     "activityTime": "day",
     "careLevel": 1,
     "behaviour": 1,
