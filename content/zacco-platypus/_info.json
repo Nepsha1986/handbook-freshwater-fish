@@ -2,7 +2,7 @@
   "scientificName": "Zacco platypus",
   "family": "Cyprinidae",
   "traits": {
-    "size": "12-15",
+    "size": "12-20",
     "lifespan": "3-5",
     "activityTime": "day",
     "careLevel": 2,
@@ -10,7 +10,7 @@
     "breedingDifficulty": 3
   },
   "tankInfo": {
-    "temperature": "18-24",
+    "temperature": "14-22",
     "volume": 80,
     "gh": "5-15",
     "ph": "6.0-7.5"
