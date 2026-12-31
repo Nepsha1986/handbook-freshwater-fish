@@ -2,7 +2,7 @@
   "scientificName": "Danio margaritatus",
   "family": "Cyprinidae",
   "traits": {
-    "size": "2.5-3.5",
+    "size": "2-2.5",
     "lifespan": "2-3",
     "activityTime": "day",
     "careLevel": 2,

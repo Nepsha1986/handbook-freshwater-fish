@@ -2,7 +2,7 @@
   "scientificName": "Botia modesta",
   "family": "Botiidae",
   "traits": {
-    "size": "12-15",
+    "size": "18-25",
     "lifespan": "5-10",
     "activityTime": "day",
     "careLevel": 3,
@@ -11,8 +11,8 @@
   },
   "tankInfo": {
     "temperature": "24-28",
-    "volume": 150,
+    "volume": 300,
     "gh": "5-12",
-    "ph": "6.5-7.5"
+    "ph": "6.0-7.5"
   }
 }
