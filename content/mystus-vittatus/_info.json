@@ -2,7 +2,7 @@
   "scientificName": "Mystus vittatus",
   "family": "Bagridae",
   "traits": {
-    "size": "8-10",
+    "size": "10-15",
     "lifespan": "5-7",
     "activityTime": "night",
     "careLevel": 2,
@@ -11,7 +11,7 @@
   },
   "tankInfo": {
     "temperature": "22-28",
-    "volume": 80,
+    "volume": 150,
     "gh": "5-15",
     "ph": "6.0-7.5"
   }

@@ -10,9 +10,9 @@
     "breedingDifficulty": 3
   },
   "tankInfo": {
-    "temperature": "24-28",
-    "volume": 100,
+    "temperature": "22-26",
+    "volume": 240,
     "gh": "5-15",
-    "ph": "6.0-7.5"
+    "ph": "5.8-7.0"
   }
 }

@@ -2,7 +2,7 @@
   "scientificName": "Toxotes jaculatrix",
   "family": "Toxotidae",
   "traits": {
-    "size": "15-20",
+    "size": "20-30",
     "lifespan": "5-10",
     "activityTime": "day",
     "careLevel": 3,
@@ -11,7 +11,7 @@
   },
   "tankInfo": {
     "temperature": "24-30",
-    "volume": 200,
+    "volume": 400,
     "gh": "10-20",
     "ph": "7.0-8.5"
   }

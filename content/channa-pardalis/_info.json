@@ -2,7 +2,7 @@
   "scientificName": "Channa pardalis",
   "family": "Channidae",
   "traits": {
-    "size": "25-30",
+    "size": "15-20",
     "lifespan": "8-12",
     "activityTime": "day",
     "careLevel": 3,
@@ -10,7 +10,7 @@
     "breedingDifficulty": 4
   },
   "tankInfo": {
-    "temperature": "22-28",
+    "temperature": "16-25",
     "volume": 150,
     "gh": "5-12",
     "ph": "6.5-7.5"

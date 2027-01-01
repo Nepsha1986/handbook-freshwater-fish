@@ -2,7 +2,7 @@
   "scientificName": "Syncrossus berdmorei",
   "family": "Botiidae",
   "traits": {
-    "size": "15-20",
+    "size": "20-25",
     "lifespan": "8-10",
     "activityTime": "day",
     "careLevel": 4,
@@ -10,8 +10,8 @@
     "breedingDifficulty": 5
   },
   "tankInfo": {
-    "temperature": "24-28",
-    "volume": 200,
+    "temperature": "21-26",
+    "volume": 350,
     "gh": "5-15",
     "ph": "6.5-7.5"
   }

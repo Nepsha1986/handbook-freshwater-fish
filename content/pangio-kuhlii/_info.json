@@ -1,18 +1,18 @@
 {
   "scientificName": "Pangio kuhlii",
-  "family": "Nemacheilidae",
+  "family": "Cobitidae",
   "traits": {
-    "size": "2.5-3.5",
-    "lifespan": "2-3",
-    "activityTime": "day",
+    "size": "8-10",
+    "lifespan": "8-10",
+    "activityTime": "night",
     "careLevel": 2,
     "behaviour": 1,
     "breedingDifficulty": 2
   },
   "tankInfo": {
-    "temperature": "20-28",
-    "volume": 30,
-    "gh": "4-12",
-    "ph": "6.5-7.5"
+    "temperature": "21-26",
+    "volume": 60,
+    "gh": "1-8",
+    "ph": "5.5-7.0"
   }
 }

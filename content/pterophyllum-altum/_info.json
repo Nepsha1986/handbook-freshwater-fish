@@ -2,7 +2,7 @@
   "scientificName": "Pterophyllum altum",
   "family": "Cichlidae",
   "traits": {
-    "size": "20-25",
+    "size": "15-18",
     "lifespan": "10-15",
     "activityTime": "day",
     "careLevel": 3,
@@ -10,9 +10,9 @@
     "breedingDifficulty": 4
   },
   "tankInfo": {
-    "temperature": "26-30",
-    "volume": 200,
-    "gh": "2-10",
-    "ph": "5.5-7.0"
+    "temperature": "28-31",
+    "volume": 300,
+    "gh": "0-5",
+    "ph": "4.8-6.5"
   }
 }

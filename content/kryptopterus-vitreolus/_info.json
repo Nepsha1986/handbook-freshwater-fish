@@ -2,9 +2,9 @@
   "scientificName": "Kryptopterus vitreolus",
   "family": "Siluridae",
   "traits": {
-    "size": "10-12",
+    "size": "6-8",
     "lifespan": "5-7",
-    "activityTime": "night",
+    "activityTime": "day",
     "careLevel": 2,
     "behaviour": 2,
     "breedingDifficulty": 3

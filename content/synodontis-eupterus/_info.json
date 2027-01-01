@@ -2,7 +2,7 @@
   "scientificName": "Synodontis eupterus",
   "family": "Mochokidae",
   "traits": {
-    "size": "15-20",
+    "size": "20-30",
     "lifespan": "8-12",
     "activityTime": "night",
     "careLevel": 2,
@@ -11,7 +11,7 @@
   },
   "tankInfo": {
     "temperature": "23-28",
-    "volume": 150,
+    "volume": 200,
     "gh": "4-15",
     "ph": "6.5-7.5"
   }

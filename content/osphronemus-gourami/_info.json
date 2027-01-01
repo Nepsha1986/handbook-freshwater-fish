@@ -2,7 +2,7 @@
   "scientificName": "Osphronemus gourami",
   "family": "Osphronemidae",
   "traits": {
-    "size": "30-50",
+    "size": "50-70",
     "lifespan": "15-20",
     "activityTime": "day",
     "careLevel": 3,
@@ -11,7 +11,7 @@
   },
   "tankInfo": {
     "temperature": "24-28",
-    "volume": 300,
+    "volume": 600,
     "gh": "5-15",
     "ph": "6.5-7.5"
   }

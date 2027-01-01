@@ -1,8 +1,8 @@
 {
   "scientificName": "Horabagrus brachysoma",
-  "family": "Bagridae",
+  "family": "Horabagridae",
   "traits": {
-    "size": "30-40",
+    "size": "30-45",
     "lifespan": "8-10",
     "activityTime": "night",
     "careLevel": 3,
@@ -10,8 +10,8 @@
     "breedingDifficulty": 4
   },
   "tankInfo": {
-    "temperature": "22-28",
-    "volume": 250,
+    "temperature": "23-26",
+    "volume": 600,
     "gh": "5-15",
     "ph": "6.0-7.5"
   }

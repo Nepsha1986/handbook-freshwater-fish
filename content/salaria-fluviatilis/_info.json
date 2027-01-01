@@ -2,15 +2,15 @@
   "scientificName": "Salaria fluviatilis",
   "family": "Blenniidae",
   "traits": {
-    "size": "15-20",
-    "lifespan": "5-8",
+    "size": "8-15",
+    "lifespan": "3-5",
     "activityTime": "day",
     "careLevel": 3,
     "behaviour": 3,
     "breedingDifficulty": 4
   },
   "tankInfo": {
-    "temperature": "10-20",
+    "temperature": "16-24",
     "volume": 100,
     "gh": "9-12",
     "ph": "7.5-8.5"

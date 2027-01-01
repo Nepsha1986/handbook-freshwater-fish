@@ -2,7 +2,7 @@
   "scientificName": "Iguanodectes geisleri",
   "family": "Iguanodectidae",
   "traits": {
-    "size": "7-9",
+    "size": "5-7",
     "lifespan": "3-5",
     "activityTime": "day",
     "careLevel": 3,
